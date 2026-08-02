@@ -28,8 +28,8 @@
 
 <div align="center">
   <a href="https://github.com/Marianeesouza">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Marianeesouza&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marianeesouza&layout=compact&theme=dracula" alt="Top Linguagens"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Marianeesouza&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
+    <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marianeesouza&layout=compact&theme=dracula" alt="Top Linguagens"/> -->
   </a>
 </div>
 
