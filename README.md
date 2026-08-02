@@ -3,7 +3,7 @@
 <p align="center">Meu nome é <strong>Mariane Souza</strong> e sou estudante de Ciência da Computação na <strong>UFRPE</strong>.</p>
 
 <p align="center">
-  <img src="https://www.ufrpe.br/sites/www.ufrpe.br/files/Marcas%20UFRPE-04.jpg" height="80" alt="Logo UFRPE"/>
+  <img src="https://ajuda.ufrpe.br/images/footer/ufrpe-uni.png" height="80" alt="Logo UFRPE"/>
 </p>
 
 ---
@@ -46,13 +46,6 @@
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
 </a>
 
-
----
-
-### 🎮 Fun facts
-
-- Sou completamente viciada em **Pokémon** — e sim, o **Gengar** é o melhor de todos. Sem debates! 😤
-- Acho que a **Pokémon Company** poderia se esforçar um pouco mais nos jogos recentes... ૮(˶╥︿╥)ა
 
 ---
 
