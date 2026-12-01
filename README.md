@@ -3,7 +3,7 @@
 <p align="center">Meu nome é <strong>Mariane Souza</strong> e sou estudante de Ciência da Computação na <strong>UFRPE</strong>.</p>
 
 <p align="center">
-  <img src="https://ajuda.ufrpe.br/images/footer/ufrpe-uni.png" height="80" alt="Logo UFRPE"/>
+  <img height="100" alt="image" src="https://github.com/user-attachments/assets/b28f4f0b-5631-4b98-a321-6786152ecae3" />
 </p>
 
 ---
@@ -18,7 +18,7 @@
 ### Minhas Habilidades
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,html,css,py,django,fastapi,figma,java,mongodb,mysql,nodejs" />
+    <img src="https://skillicons.dev/icons?i=git,java,spring,mongodb,mysql,docker,py,django,fastapi,html,css" />
   </a>
 </p>
 
@@ -28,8 +28,8 @@
 
 <div align="center">
   <a href="https://github.com/Marianeesouza">
-    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Marianeesouza&show_icons=true&theme=tokyonight" alt="GitHub Stats"/>
-    <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marianeesouza&layout=compact&theme=dracula" alt="Top Linguagens"/> -->
+    <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Marianeesouza&rank_icon=github&show_icons=true&include_all_commits=true&theme=cobalt" alt="GitHub Stats"/>
+    <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs?username=Marianeesouza&layout=donut&langs_count=4&theme=cobalt" alt="Top Linguagens"/>
   </a>
 </div>
 
@@ -38,7 +38,7 @@
 ### Onde me encontrar
 
 <div>
-  <a href="mailto:mariane.elisa@ufrpe.br">
+  <a href="mailto:marianeessouza@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Badge"/>
   </a>
 </div>
